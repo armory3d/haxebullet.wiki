@@ -25,4 +25,4 @@ It's easy to extend I think if you miss something from the library.
 
 And you should update hxcpp and haxe first, if needed.
 
-That's the way I did it, and I am an cpp noob, so I don't know if it's the best way hehe.
+That's the way I did it, and I am a cpp noob, so I don't know if it's the best way hehe.
